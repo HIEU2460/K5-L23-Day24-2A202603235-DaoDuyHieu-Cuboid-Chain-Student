@@ -1,0 +1,13 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f08,4316,Car,HIEU,DUONG,2,E6,chinh,co,T,R-HIEU-06: hộp trùng với 4298 (BEV-IoU=0.894); đã xóa
+1,L1,s01f08,4317,Car,HIEU,DUONG,2,E6,chinh,co,T,R-HIEU-06: hộp trùng với 4301 (BEV-IoU=0.633); đã xóa
+1,L1,s01f08,4318,Car,HIEU,DUONG,2,E6,chinh,co,T,R-HIEU-06: hộp trùng với 4297 (BEV-IoU=0.892); đã xóa
+1,L1,s01f08,4299,Car,HIEU,DUONG,2,E2,chinh,co,PL,R-HIEU-03: đáy lơ lửng +0.44m so với ground_z=-2.28m; đã hạ z=-1.48m
+1,L1,s01f08,4304,Car,HIEU,DUONG,2,E2,chinh,co,T,R-HIEU-03: đáy lơ lửng +0.56m so với ground_z=-2.16m; đã hạ z=-1.12m
+1,L1,s01f08,4322,Car,HIEU,DUONG,2,E2,chinh,co,T,R-HIEU-03: đáy lơ lửng +0.85m so với ground_z=-2.19m; đã hạ z=-1.30m
+1,L1,s01f08,4322,Car,HIEU,DUONG,2,E3,chinh,co,T,R-HIEU-04: Car quá khổ l=6.25m w=2.31m; đã chỉnh 4.70x1.85x1.65m
+1,L1,s01f59,4287,Car,HIEU,DUONG,2,E2,chinh,co,PL,R-HIEU-03: đáy lơ lửng +1.08m so với ground_z=-1.88m; đã hạ z=-0.88m h=1.85m và dịch y=-35.80m ôm đủ 26 điểm nóc xe
+1,L1,s03f40,4326,Cyclist,HIEU,DUONG,2,E3,chinh,co,T,R-HIEU-04: Cyclist quá ngắn l=1.08m w=0.99m; đã chỉnh 1.75x0.72x1.69m
+1,L1,s04f43,,Cyclist,HIEU,DUONG,2,E5,nang,co,T,"R-HIEU-07: thiếu Cyclist tại (-6.30,-15.14) r=16.4m (151 điểm, thấy rõ cam03); đã thêm id=4335"
+1,L1,s04f47,4330,Cyclist,HIEU,DUONG,2,E2,chinh,co,T,R-HIEU-03: đáy lơ lửng +0.62m so với ground_z=-1.79m; đã hạ z=-0.90m
+1,L1,s04f47,4330,Cyclist,HIEU,DUONG,2,E3,chinh,co,T,R-HIEU-04: Cyclist quá thấp h=1.12m; đã chỉnh w=0.75m h=1.68m
