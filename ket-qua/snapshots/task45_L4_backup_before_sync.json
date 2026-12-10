@@ -1,0 +1,3308 @@
+{
+  "version": 0,
+  "tags": [],
+  "shapes": [
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 0,
+      "id": 11323,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        2.2908,
+        -44.5524,
+        -1.2135,
+        0.0,
+        0.0,
+        4.8652,
+        4.2018,
+        1.7897,
+        1.4848,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "3"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.87"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 0,
+      "id": 11324,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -0.505,
+        13.8942,
+        -0.8551,
+        0.0,
+        0.0,
+        4.6491,
+        4.0728,
+        1.6581,
+        1.4362,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "4"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.87"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 0,
+      "id": 11325,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        12.1078,
+        32.8364,
+        -0.9806,
+        0.0,
+        0.0,
+        4.7106,
+        3.8086,
+        1.6501,
+        1.4694,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "5"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.70"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 459,
+      "frame": 0,
+      "id": 11485,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -7.2352,
+        -38.3713,
+        -0.972,
+        0.0,
+        0.0,
+        1.6788,
+        2.0087,
+        0.6191,
+        1.74,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 316,
+          "value": "11"
+        },
+        {
+          "spec_id": 317,
+          "value": "0.46"
+        },
+        {
+          "spec_id": 318,
+          "value": ""
+        },
+        {
+          "spec_id": 319,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 0,
+      "id": 11320,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        3.1869,
+        -21.665,
+        -1.1606,
+        0.0,
+        0.0,
+        4.7267,
+        4.0783,
+        1.8926,
+        1.5696,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "0"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.94"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 0,
+      "id": 11321,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -0.2456,
+        -16.297,
+        -1.085,
+        0.0,
+        0.0,
+        4.7462,
+        3.933,
+        1.8709,
+        1.5424,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "1"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.93"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 0,
+      "id": 11322,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -2.3002,
+        -29.6513,
+        -1.038,
+        0.0,
+        0.0,
+        4.8283,
+        4.0484,
+        1.7392,
+        1.5369,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "2"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.88"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 1,
+      "id": 11425,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        3.5463,
+        -23.6994,
+        -1.0569,
+        0.0,
+        0.0,
+        1.5732,
+        4.293,
+        1.7361,
+        1.434,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "7"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.88"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 1,
+      "id": 11424,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        3.5612,
+        -16.8093,
+        -0.94,
+        0.0,
+        0.0,
+        1.6263,
+        4.7398,
+        1.817,
+        1.4792,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "6"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.91"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 1,
+      "id": 11423,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        4.0071,
+        12.5625,
+        -0.7344,
+        0.0,
+        0.0,
+        1.6017,
+        3.8762,
+        1.7143,
+        1.8881,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "5"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.93"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 1,
+      "id": 11438,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -0.9016469088197052,
+        -28.11511084830893,
+        -0.7275,
+        0.0,
+        0.0,
+        -1.5282247381998626,
+        3.7812,
+        1.6363,
+        1.4225,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "20"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.52"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 1,
+      "id": 11422,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        7.4068,
+        34.7408,
+        -0.9081,
+        0.0,
+        0.0,
+        1.5647,
+        3.9245,
+        1.8238,
+        1.7041,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "4"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.94"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 1,
+      "id": 11421,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        3.9146,
+        -8.9886,
+        -0.9943,
+        0.0,
+        0.0,
+        1.5603,
+        5.0068,
+        1.8524,
+        1.5139,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "3"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.94"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 1,
+      "id": 11420,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        3.7656,
+        6.8617,
+        -0.787,
+        0.0,
+        0.0,
+        1.5655,
+        4.6089,
+        1.7981,
+        1.6391,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "2"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.94"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 1,
+      "id": 11418,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -0.4708,
+        -11.3348,
+        -0.9123,
+        0.0,
+        0.0,
+        4.7183,
+        4.1952,
+        1.889,
+        1.4537,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "0"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.95"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 1,
+      "id": 11419,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        9.8174,
+        -12.3745,
+        -1.2304,
+        0.0,
+        0.0,
+        1.5856,
+        4.6271,
+        1.8128,
+        1.4961,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "1"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.95"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 459,
+      "frame": 1,
+      "id": 11486,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -7.259899296049149,
+        29.59407441097371,
+        -0.5216942560252203,
+        0.0,
+        0.0,
+        -1.5181544243484641,
+        1.1239548327778757,
+        0.8293456466361321,
+        1.98401968238501,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 316,
+          "value": ""
+        },
+        {
+          "spec_id": 317,
+          "value": ""
+        },
+        {
+          "spec_id": 318,
+          "value": ""
+        },
+        {
+          "spec_id": 319,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 459,
+      "frame": 1,
+      "id": 11436,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -8.1907,
+        25.5132,
+        -0.7499,
+        0.0,
+        0.0,
+        0.1322229530539134,
+        1.8091,
+        0.6873,
+        1.7208,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 316,
+          "value": "18"
+        },
+        {
+          "spec_id": 317,
+          "value": "0.57"
+        },
+        {
+          "spec_id": 318,
+          "value": ""
+        },
+        {
+          "spec_id": 319,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 1,
+      "id": 11429,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        3.643,
+        -31.9631,
+        -0.833,
+        0.0,
+        0.0,
+        1.5875,
+        4.2729,
+        1.731,
+        1.51,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "11"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.78"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 1,
+      "id": 11428,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        3.8171,
+        -1.2953,
+        -0.9696,
+        0.0,
+        0.0,
+        1.5607,
+        4.2756,
+        1.6975,
+        1.3591,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "10"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.84"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 1,
+      "id": 11427,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        7.2489,
+        2.7007,
+        -1.123,
+        0.0,
+        0.0,
+        1.5862,
+        4.0429,
+        1.6877,
+        1.4385,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "9"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.87"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 1,
+      "id": 11426,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -0.5817,
+        19.7615,
+        -0.9137,
+        0.0,
+        0.0,
+        4.7082,
+        4.2154,
+        1.7258,
+        1.45,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "8"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.87"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 2,
+      "id": 11456,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -6.0337,
+        32.0453,
+        -1.4199,
+        0.0,
+        0.0,
+        4.7785,
+        4.4567,
+        1.7284,
+        1.4775,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "9"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.89"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 2,
+      "id": 11447,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        10.3472,
+        15.7451,
+        -1.3168,
+        0.0,
+        0.0,
+        1.6009,
+        4.3963,
+        1.8591,
+        1.4814,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "0"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.95"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 2,
+      "id": 11448,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -3.421,
+        -11.7308,
+        -0.9242,
+        0.0,
+        0.0,
+        4.7328,
+        4.3015,
+        1.7368,
+        1.4461,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "1"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.95"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 2,
+      "id": 11449,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -6.686,
+        -11.6161,
+        -0.7269,
+        0.0,
+        0.0,
+        4.7487,
+        4.7946,
+        1.8813,
+        1.6633,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "2"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.94"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 2,
+      "id": 11450,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        10.348,
+        34.6996,
+        -1.734,
+        0.0,
+        0.0,
+        1.5267,
+        4.5622,
+        1.8044,
+        1.5262,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "3"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.94"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 2,
+      "id": 11451,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        7.3439,
+        19.3107,
+        -1.2942,
+        0.0,
+        0.0,
+        1.5886,
+        4.219,
+        1.7451,
+        1.4989,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "4"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.94"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 2,
+      "id": 11452,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -0.5642,
+        -23.6605,
+        -0.8914,
+        0.0,
+        0.0,
+        4.7026,
+        3.639,
+        1.8783,
+        1.4079,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "5"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.92"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 2,
+      "id": 11453,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        6.4127,
+        0.8319,
+        -1.0612,
+        0.0,
+        0.0,
+        1.5685,
+        4.6107,
+        1.8509,
+        1.446,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "6"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.92"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 2,
+      "id": 11454,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        9.7153,
+        -17.3152,
+        -0.9266,
+        0.0,
+        0.0,
+        1.5503,
+        4.6533,
+        1.7824,
+        1.5806,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "7"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.92"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 2,
+      "id": 11455,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        6.7387,
+        -29.0242,
+        -0.8213,
+        0.0,
+        0.0,
+        1.5487,
+        4.6027,
+        1.8751,
+        1.583,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "8"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.89"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 2,
+      "id": 11457,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -0.3441,
+        27.2751,
+        -1.3974,
+        0.0,
+        0.0,
+        4.7273,
+        4.3772,
+        1.9465,
+        1.6026,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "10"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.89"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 2,
+      "id": 11458,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -3.1786,
+        30.5942,
+        -1.2773,
+        0.0,
+        0.0,
+        4.6335,
+        4.3863,
+        1.7892,
+        1.5585,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "11"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.86"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 2,
+      "id": 11459,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -3.6827,
+        -42.5852,
+        -0.5296,
+        0.0,
+        0.0,
+        4.7268,
+        4.2652,
+        1.8604,
+        1.559,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "12"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.81"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 2,
+      "id": 11460,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        9.8489,
+        -0.6421,
+        -1.0361,
+        0.0,
+        0.0,
+        1.4719,
+        4.4653,
+        1.6338,
+        1.429,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "13"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.66"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 459,
+      "frame": 2,
+      "id": 11462,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -3.0296,
+        12.763,
+        -0.6785,
+        0.0,
+        0.0,
+        4.5694,
+        2.2088,
+        0.6892,
+        1.8147,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 316,
+          "value": "15"
+        },
+        {
+          "spec_id": 317,
+          "value": "0.54"
+        },
+        {
+          "spec_id": 318,
+          "value": "l"
+        },
+        {
+          "spec_id": 319,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 3,
+      "id": 11473,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -0.2085,
+        33.6362,
+        -0.5084,
+        0.0,
+        0.0,
+        4.7003,
+        4.0317,
+        1.8153,
+        1.7447,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "8"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.79"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 459,
+      "frame": 3,
+      "id": 11487,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -5.357450594552459,
+        -37.85697233525192,
+        -1.2356093466972298,
+        0.0,
+        0.0,
+        4.9038,
+        1.4616365143288297,
+        0.5893070212111565,
+        1.5237186933944586,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 316,
+          "value": "17"
+        },
+        {
+          "spec_id": 317,
+          "value": "0.33"
+        },
+        {
+          "spec_id": 318,
+          "value": ""
+        },
+        {
+          "spec_id": 319,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 3,
+      "id": 11474,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        12.784,
+        37.3099,
+        -1.0486,
+        0.0,
+        0.0,
+        1.6263,
+        4.4519,
+        1.7974,
+        1.5266,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "9"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.50"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 3,
+      "id": 11478,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        9.4864,
+        26.5695,
+        -1.3909,
+        0.0,
+        0.0,
+        1.506,
+        4.215,
+        1.7434,
+        1.5281,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "13"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.41"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 3,
+      "id": 11475,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -41.33212721572808,
+        7.416223739967248,
+        -0.1465,
+        0.0,
+        0.0,
+        -3.103687592263296,
+        3.8403,
+        1.7813,
+        1.6452,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "10"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.47"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 3,
+      "id": 11465,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -2.7058,
+        -10.0942,
+        -1.0009,
+        0.0,
+        0.0,
+        4.7485,
+        4.27,
+        1.7563,
+        1.4352,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "0"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.94"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 3,
+      "id": 11466,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        7.5147,
+        -39.66,
+        -1.2959,
+        0.0,
+        0.0,
+        1.5637,
+        4.3727,
+        1.9062,
+        1.5576,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "1"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.94"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 3,
+      "id": 11467,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        4.0654,
+        8.7782,
+        -0.8363,
+        0.0,
+        0.0,
+        1.5797,
+        4.6428,
+        1.7447,
+        1.4823,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "2"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.94"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 3,
+      "id": 11472,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -5.822112105825017,
+        -13.94117877170232,
+        -0.9002325145442776,
+        0.0,
+        0.0,
+        4.7473,
+        4.137277310924367,
+        1.9037923076922874,
+        1.8295650290885577,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "7"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.87"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 3,
+      "id": 11468,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -5.9136,
+        26.8133,
+        -0.7286,
+        0.0,
+        0.0,
+        4.6641,
+        4.3883,
+        1.7679,
+        1.4389,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "3"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.93"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 3,
+      "id": 11469,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -5.7221,
+        -0.3065,
+        -0.8093,
+        0.0,
+        0.0,
+        4.7293,
+        4.5618,
+        1.8686,
+        1.4569,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "4"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.90"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 3,
+      "id": 11470,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -5.2329,
+        49.5805,
+        -0.6432,
+        0.0,
+        0.0,
+        4.6007,
+        4.7249,
+        1.9632,
+        1.7628,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "5"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.90"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 457,
+      "frame": 3,
+      "id": 11488,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -31.151501430203762,
+        18.049309488872012,
+        0.06529780219780434,
+        0.0,
+        0.0,
+        1.662862692555755,
+        5.6371669715622685,
+        2.013757687190592,
+        2.377595604395612,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 308,
+          "value": "11"
+        },
+        {
+          "spec_id": 309,
+          "value": "0.45"
+        },
+        {
+          "spec_id": 310,
+          "value": ""
+        },
+        {
+          "spec_id": 311,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 3,
+      "id": 11471,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -0.4739,
+        -34.8131,
+        -1.1616,
+        0.0,
+        0.0,
+        4.6807,
+        4.0277,
+        1.8121,
+        1.6113,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "6"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.88"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 458,
+      "frame": 4,
+      "id": 11491,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        3.169142795789753,
+        5.398706156090878,
+        -0.14103047447851158,
+        0.0,
+        0.0,
+        -1.5628387546695997,
+        12.190358435737611,
+        2.904547795570193,
+        3.2133966178532822,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 312,
+          "value": ""
+        },
+        {
+          "spec_id": 313,
+          "value": ""
+        },
+        {
+          "spec_id": 314,
+          "value": ""
+        },
+        {
+          "spec_id": 315,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 4,
+      "id": 11489,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        41.3859,
+        -27.0341,
+        -2.1956,
+        0.0,
+        0.0,
+        6.2393,
+        3.3715,
+        1.826,
+        1.5172,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "6"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.68"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 4,
+      "id": 11393,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        3.1966,
+        -12.8922,
+        -0.8085,
+        0.0,
+        0.0,
+        4.7192,
+        4.0656,
+        1.8142,
+        1.6137,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "2"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.94"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 4,
+      "id": 11394,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -5.258,
+        34.8008,
+        -0.7836,
+        0.0,
+        0.0,
+        4.6593,
+        4.2673,
+        1.8437,
+        1.5485,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "3"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.93"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 4,
+      "id": 11395,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -25.5496,
+        -38.2327,
+        0.0138,
+        0.0,
+        0.0,
+        3.3816,
+        4.2147,
+        1.7587,
+        1.9932,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "4"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.74"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 4,
+      "id": 11401,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -2.589,
+        -21.2026,
+        -0.25,
+        0.0,
+        0.0,
+        4.7474,
+        4.4003,
+        1.7861,
+        1.6588,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "10"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.51"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 459,
+      "frame": 4,
+      "id": 11403,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -11.6953,
+        -21.0934,
+        -0.8168,
+        0.0,
+        0.0,
+        5.2473,
+        1.9063,
+        0.7199,
+        1.7816,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 316,
+          "value": "12"
+        },
+        {
+          "spec_id": 317,
+          "value": "0.48"
+        },
+        {
+          "spec_id": 318,
+          "value": ""
+        },
+        {
+          "spec_id": 319,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 4,
+      "id": 11392,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -5.574,
+        -2.9968,
+        -0.8535,
+        0.0,
+        0.0,
+        4.6976,
+        4.4222,
+        1.6661,
+        1.4344,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "1"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.95"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 4,
+      "id": 11391,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        2.7945,
+        -3.464,
+        -0.8533,
+        0.0,
+        0.0,
+        4.6743,
+        4.1545,
+        1.6751,
+        1.3614,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "0"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.96"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 4,
+      "id": 11490,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        3.8440692861386663,
+        -19.311473977351532,
+        -0.6466208128995186,
+        0.0,
+        0.0,
+        4.7192,
+        4.065600000000006,
+        1.8141999999999985,
+        2.1587130182504124,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "2"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.94"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 5,
+      "id": 11350,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        7.0727,
+        9.2048,
+        -1.0309,
+        0.0,
+        0.0,
+        1.5969,
+        4.189,
+        1.6534,
+        1.3525,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "0"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.95"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 5,
+      "id": 11352,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        7.2649,
+        19.4784,
+        -0.9127,
+        0.0,
+        0.0,
+        4.7683,
+        4.3191,
+        1.7176,
+        1.3482,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "2"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.69"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 5,
+      "id": 11390,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        -4.067507686207366,
+        -4.960274342607111,
+        -0.5315194438422326,
+        0.0,
+        0.0,
+        1.5767,
+        4.896100000000005,
+        1.991517582417574,
+        2.2974410854866774,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "40"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.21"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 457,
+      "frame": 5,
+      "id": 11492,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        17.707428273332013,
+        24.770935546161432,
+        -0.7516343924403837,
+        0.0,
+        0.0,
+        1.5773387723830685,
+        11.259577179260479,
+        3.9729560402648074,
+        3.6142095239741017,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 308,
+          "value": ""
+        },
+        {
+          "spec_id": 309,
+          "value": ""
+        },
+        {
+          "spec_id": 310,
+          "value": ""
+        },
+        {
+          "spec_id": 311,
+          "value": ""
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "cuboid",
+      "label_id": 456,
+      "frame": 5,
+      "id": 11351,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        7.2101,
+        -27.9379,
+        -1.1494,
+        0.0,
+        0.0,
+        1.5316,
+        4.1304,
+        1.7831,
+        1.5521,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 304,
+          "value": "1"
+        },
+        {
+          "spec_id": 305,
+          "value": "0.90"
+        },
+        {
+          "spec_id": 306,
+          "value": ""
+        },
+        {
+          "spec_id": 307,
+          "value": ""
+        }
+      ],
+      "elements": []
+    }
+  ],
+  "tracks": [],
+  "intervals": []
+}

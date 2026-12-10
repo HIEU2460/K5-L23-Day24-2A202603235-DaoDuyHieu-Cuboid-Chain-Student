@@ -159,3 +159,59 @@ python3 ket-qua/checks.py ket-qua/snapshots/r2_L<n>_<VAI>.csv \
   3. Chạy lại `tests/test_checks.py` (cập nhật case `size_range`) và ghi mã đề xuất đổi quy tắc đã duyệt vào `cr_form.csv` và `guideline_v1.md` trước khi áp dụng cho vòng 2.
 - **Nếu nhận Đơn B (tách `Cyclist` thành 2 hộp người và xe):**
   1. Bổ sung vào `rule_overlap` ngoại lệ không báo `E6` cho cặp `Pedestrian`–`Cyclist`/`Vehicle` thuộc cùng một cụm xe đạp khi có quy tắc tách hộp đã duyệt trong `guideline_v1.md`.
+
+---
+
+## 5. Kết quả phần L4 của MINH
+
+> Phần này ghi nhận kết quả xử lý và đồng bộ cuboid L4 của MINH. Đây là kết quả kiểm tra riêng bằng `scripts/checks_starter.py`, không phải kết quả đánh giá 8 luật của `ket-qua/checks.py` ở các mục trên.
+
+### 5.1 Phạm vi và dữ liệu
+
+- **Người thực hiện:** MINH.
+- **CVAT Task:** `#45` — `D14-DAY24-MINH-L4-A`.
+- **6 frame:** `s02f01`, `s05f47`, `s05f41`, `s02f13`, `s04f27`, `s04f54`.
+- **Snapshot pre-label ban đầu:** `ket-qua/snapshots/r1_L4_T_prelabel.csv` — 165 cuboid.
+- **Snapshot cuối:** `ket-qua/snapshots/r1_L4_T.csv` — 65 cuboid.
+
+### 5.2 Kết quả kiểm tra QA
+
+Chạy `scripts/checks_starter.py` trên snapshot cuối với dữ liệu Data-VF:
+
+- Số cuboid đầu ra: **65**.
+- Số cờ QA: **0**.
+- File kết quả: `ket-qua/qa/r1_L4_T_final_flags.csv`.
+- File CSV chỉ có header, không có dòng flag.
+
+Kết quả này xác nhận snapshot cuối không còn vi phạm các điều kiện được kiểm tra bởi `checks_starter.py`; không đồng nghĩa với việc mọi kích thước hình học đã được xác minh là ground truth.
+
+### 5.3 Chi phí chỉnh sửa so với pre-label
+
+Kết quả đối chiếu `r1_L4_T_prelabel.csv` với `r1_L4_T.csv`:
+
+| Chỉ số | Kết quả |
+| --- | ---: |
+| Frame | 6 |
+| Pre-label | 165 |
+| Final | 65 |
+| Kept | 52 |
+| Edited | 7 |
+| Deleted | 106 |
+| Added | 6 |
+| Chi phí sửa | 41,3 |
+| Chi phí vẽ từ đầu | 65 |
+| Tiết kiệm | **36,5%** |
+
+Các chỉ số `kept`, `edited`, `deleted`, `added` thuộc phép so sánh với pre-label ban đầu, không phải số lượng thao tác tạo/xóa shape trong lần đồng bộ CVAT cuối cùng.
+
+### 5.4 Đồng bộ và kiểm chứng ngược với CVAT
+
+- Sao lưu annotation trước đồng bộ: `ket-qua/snapshots/task45_L4_backup_before_sync.json` — 66 shapes.
+- Đồng bộ snapshot cuối lên CVAT Task `#45`: cập nhật 65 cuboid, giữ nguyên ID; xóa cuboid ID `11478`; không tạo ID mới.
+- Xuất annotation từ CVAT sau đồng bộ: `ket-qua/snapshots/r1_L4_T_cvat_synced.csv` — 65 cuboid trên 6 frame.
+- Đối chiếu `r1_L4_T.csv` với `r1_L4_T_cvat_synced.csv`: so sánh ID, frame, class, tọa độ tâm, kích thước, yaw và trạng thái occluded.
+- **Kết quả đối chiếu: 65/65 khớp, 0 khác biệt — PASS.**
+
+### 5.5 Kết luận phần L4
+
+Phần L4 đã hoàn tất snapshot cuối, kiểm tra QA, đồng bộ lên CVAT và xuất ngược để đối chiếu. Bằng chứng hiện có gồm snapshot pre-label, snapshot cuối, file QA, bản sao lưu trước đồng bộ, CSV xuất ngược từ CVAT và audit log. Kết quả tiết kiệm theo phép so sánh pre-label là 36,5%; kết quả đồng bộ được xác nhận độc lập bằng phép đối chiếu CSV 65/65.
