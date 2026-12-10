@@ -11,6 +11,12 @@ import re
 from cvat_sdk import make_client
 
 
+# CVAT 2.74 may round a vertical cuboid to a sub-degree roll/pitch value.
+# Day 24 snapshots do not store roll/pitch, so tolerate only numerical noise
+# and continue rejecting visibly tilted cuboids.
+VERTICAL_ANGLE_TOLERANCE = math.radians(1.0)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--host", required=True)
@@ -37,9 +43,18 @@ def main():
                     or not 0 <= offset < len(frames)):
                 parser.error("Task có hình dạng hoặc frame ngoài quy ước Day 24")
             x, y, z, rx, ry, yaw, length, width, height = shape.points[:9]
-            if (abs(rx) > 1e-6 or abs(ry) > 1e-6
-                    or not all(map(math.isfinite, shape.points[:9])) or min(length, width, height) <= 0):
-                parser.error("Cuboid phải thẳng đứng, có tọa độ hữu hạn và kích thước dương")
+            raw = (x, y, z, rx, ry, yaw, length, width, height)
+            # CVAT can preserve a negative scale when a cuboid was dragged
+            # through an opposite corner.  The geometry is still valid; the
+            # snapshot schema stores positive dimensions.  Day 14's exporter
+            # uses the same normalization.
+            length, width, height = abs(length), abs(width), abs(height)
+            if (abs(rx) > VERTICAL_ANGLE_TOLERANCE or abs(ry) > VERTICAL_ANGLE_TOLERANCE
+                    or not all(map(math.isfinite, raw)) or min(length, width, height) <= 0):
+                parser.error(
+                    f"Cuboid không hợp lệ: frame={frames[offset]}, id={shape.id}, "
+                    f"rx={rx}, ry={ry}, kích thước gốc=({raw[6]}, {raw[7]}, {raw[8]})"
+                )
             rows.append((frames[offset], shape.id, labels[shape.label_id], x, y, z, length, width,
                          height, yaw % math.tau, int(shape.occluded)))
     args.out.parent.mkdir(parents=True, exist_ok=True)
