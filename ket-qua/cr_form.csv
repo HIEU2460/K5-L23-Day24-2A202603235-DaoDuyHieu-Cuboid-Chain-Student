@@ -1,0 +1,5 @@
+de_xuat_id,rule_id,clip_frame,quy_tac_hien_tai,de_nghi,bang_chung,trang_thai,nguoi_duyet
+CR-03235-01,R-03235-06,s01f08,v0 chưa có tiêu chí phát hiện hộp trùng,Cờ E6 khi hai hộp cùng lớp có BEV-IoU > 0.60; phải đối chiếu camera/BEV trước khi xóa hộp,"L1 s01f08 có 3 ca E6 với BEV-IoU=0.894, 0.633 và 0.892",da_duyet,HIEU;DUONG;SON;MINH
+CR-03235-02,R-03235-07,s04f43,v0 chỉ nêu thiếu vật trong 50 m,"Khi xác minh vật bằng điểm LiDAR và camera, ghi tọa độ, khoảng cách và góc nhìn; vật <=30 m là E5 mức nặng","L1 s04f43: thiếu Cyclist, r=16.4 m, 151 điểm, thấy rõ ở cam03",da_duyet,HIEU;DUONG;SON;MINH
+CR-03235-03,R-03235-04,s01f08,v0 có ngưỡng đáy nhưng chưa bắt buộc ghi số đo,Trước khi lưu phải kiểm bottom_z-ground_z ở Side view; audit ghi ground_z và độ lệch khi vượt 0.30 m,"5 ca E2: độ lệch +0.44, +0.56, +0.85, +1.08 và +0.62 m",da_duyet,HIEU;DUONG;SON;MINH
+CR-03235-04,R-03235-05,s01f08;s03f40;s04f47,v0 chưa yêu cầu ghi kích thước quan sát được,"Kiểm dài/rộng/cao theo lớp, ghi kích thước sai và kích thước sửa trong audit; dùng dung sai 15%","3 ca E3: Car l=6.25 m; Cyclist l=1.08 m, h=1.12 m",da_duyet,HIEU;DUONG;SON;MINH

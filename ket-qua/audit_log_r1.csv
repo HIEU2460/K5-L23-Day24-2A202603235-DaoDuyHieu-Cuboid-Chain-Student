@@ -1,13 +1,22 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
-1,L1,s01f08,4316,Car,HIEU,DUONG,2,E6,chinh,co,T,R-HIEU-06: hộp trùng với 4298 (BEV-IoU=0.894); đã xóa
-1,L1,s01f08,4317,Car,HIEU,DUONG,2,E6,chinh,co,T,R-HIEU-06: hộp trùng với 4301 (BEV-IoU=0.633); đã xóa
-1,L1,s01f08,4318,Car,HIEU,DUONG,2,E6,chinh,co,T,R-HIEU-06: hộp trùng với 4297 (BEV-IoU=0.892); đã xóa
-1,L1,s01f08,4299,Car,HIEU,DUONG,2,E2,chinh,co,PL,R-HIEU-03: đáy lơ lửng +0.44m so với ground_z=-2.28m; đã hạ z=-1.48m
-1,L1,s01f08,4304,Car,HIEU,DUONG,2,E2,chinh,co,T,R-HIEU-03: đáy lơ lửng +0.56m so với ground_z=-2.16m; đã hạ z=-1.12m
-1,L1,s01f08,4322,Car,HIEU,DUONG,2,E2,chinh,co,T,R-HIEU-03: đáy lơ lửng +0.85m so với ground_z=-2.19m; đã hạ z=-1.30m
-1,L1,s01f08,4322,Car,HIEU,DUONG,2,E3,chinh,co,T,R-HIEU-04: Car quá khổ l=6.25m w=2.31m; đã chỉnh 4.70x1.85x1.65m
-1,L1,s01f59,4287,Car,HIEU,DUONG,2,E2,chinh,co,PL,R-HIEU-03: đáy lơ lửng +1.08m so với ground_z=-1.88m; đã hạ z=-0.88m h=1.85m và dịch y=-35.80m ôm đủ 26 điểm nóc xe
-1,L1,s03f40,4326,Cyclist,HIEU,DUONG,2,E3,chinh,co,T,R-HIEU-04: Cyclist quá ngắn l=1.08m w=0.99m; đã chỉnh 1.75x0.72x1.69m
-1,L1,s04f43,,Cyclist,HIEU,DUONG,2,E5,nang,co,T,"R-HIEU-07: thiếu Cyclist tại (-6.30,-15.14) r=16.4m (151 điểm, thấy rõ cam03); đã thêm id=4335"
-1,L1,s04f47,4330,Cyclist,HIEU,DUONG,2,E2,chinh,co,T,R-HIEU-03: đáy lơ lửng +0.62m so với ground_z=-1.79m; đã hạ z=-0.90m
-1,L1,s04f47,4330,Cyclist,HIEU,DUONG,2,E3,chinh,co,T,R-HIEU-04: Cyclist quá thấp h=1.12m; đã chỉnh w=0.75m h=1.68m
+1,L1,s01f08,4316,Car,HIEU,DUONG,2,E6,chinh,co,T,R-03235-06: hộp trùng với 4298 (BEV-IoU=0.894); đã xóa
+1,L1,s01f08,4317,Car,HIEU,DUONG,2,E6,chinh,co,T,R-03235-06: hộp trùng với 4301 (BEV-IoU=0.633); đã xóa
+1,L1,s01f08,4318,Car,HIEU,DUONG,2,E6,chinh,co,T,R-03235-06: hộp trùng với 4297 (BEV-IoU=0.892); đã xóa
+1,L1,s01f08,4299,Car,HIEU,DUONG,2,E2,chinh,co,PL,R-03235-04: đáy lơ lửng +0.44m so với ground_z=-2.28m; đã hạ z=-1.48m
+1,L1,s01f08,4304,Car,HIEU,DUONG,2,E2,chinh,co,T,R-03235-04: đáy lơ lửng +0.56m so với ground_z=-2.16m; đã hạ z=-1.12m
+1,L1,s01f08,4322,Car,HIEU,DUONG,2,E2,chinh,co,T,R-03235-04: đáy lơ lửng +0.85m so với ground_z=-2.19m; đã hạ z=-1.30m
+1,L1,s01f08,4322,Car,HIEU,DUONG,2,E3,chinh,co,T,R-03235-05: Car quá khổ l=6.25m w=2.31m; đã chỉnh 4.70x1.85x1.65m
+1,L1,s01f59,4287,Car,HIEU,DUONG,2,E2,chinh,co,PL,R-03235-04: đáy lơ lửng +1.08m so với ground_z=-1.88m; đã hạ z=-0.88m h=1.85m và dịch y=-35.80m ôm đủ 26 điểm nóc xe
+1,L1,s03f40,4326,Cyclist,HIEU,DUONG,2,E3,chinh,co,T,R-03235-05: Cyclist quá ngắn l=1.08m w=0.99m; đã chỉnh 1.75x0.72x1.69m
+1,L1,s04f43,,Cyclist,HIEU,DUONG,2,E5,nang,co,T,"R-03235-07: thiếu Cyclist tại (-6.30,-15.14) r=16.4m (151 điểm, thấy rõ cam03); đã thêm id=4335"
+1,L1,s04f47,4330,Cyclist,HIEU,DUONG,2,E2,chinh,co,T,R-03235-04: đáy lơ lửng +0.62m so với ground_z=-1.79m; đã hạ z=-0.90m
+1,L1,s04f47,4330,Cyclist,HIEU,DUONG,2,E3,chinh,co,T,R-03235-05: Cyclist quá thấp h=1.12m; đã chỉnh w=0.75m h=1.68m
+1,L1,s01f59,4279,Car,HIEU,SON,3,E2,chinh,khong,T,"R-03235-04: checks.py gắn cờ đáy lệch 0.91m; kiểm tra lại theo ngữ cảnh rìa đường, giữ nguyên và ghi nhận là cờ cần xem bằng mắt"
+1,L3,s01f34,4903,Cyclist,SON,MINH,2,E2,chinh,co,T,R-03235-04: checks.py gắn cờ đáy lệch 0.38m; lượt K2 chỉnh z để đáy bám ground cục bộ
+1,L3,s01f56,5006,Car,SON,MINH,2,E1,chinh,co,T,R-03235-02: checks.py gắn cờ yaw PCA; lượt K2 chỉnh yaw theo trục PCA và căn lại tâm hộp
+1,L3,s03f53,4993,Car,SON,MINH,2,E2,chinh,co,T,R-03235-04: checks.py gắn cờ đáy lệch 0.70m; lượt K2 chỉnh z theo ground cục bộ
+1,L3,s03f53,4999,Bus,SON,MINH,2,E2,chinh,co,T,R-03235-04: checks.py gắn cờ đáy lệch 0.39m; lượt K2 chỉnh z theo ground cục bộ
+1,L3,s03f53,4999,Bus,SON,MINH,2,E3,chinh,co,T,R-03235-05: checks.py gắn cờ chiều rộng ngoài ngưỡng; lượt K2 chỉnh w=3.00m
+1,L3,s05f01,4958,Car,SON,MINH,2,E3,chinh,co,T,R-03235-05: checks.py gắn cờ l/w ngoài ngưỡng; lượt K2 chỉnh kích thước về 4.70x1.95x1.65m
+1,L3,s05f01,4963,Car,SON,MINH,2,E7,chinh,co,T,R-03235-03: checks.py gắn cờ lệch tâm; lượt K2 căn lại tâm theo cụm điểm
+1,L3,s05f01,4972,Truck,SON,MINH,2,E3,chinh,co,T,R-03235-05: checks.py gắn cờ chiều rộng ngoài ngưỡng; lượt K2 chỉnh w=2.40m

@@ -1,7 +1,7 @@
 # TEAM · Day 24
 
-- Mã nhóm:
-- Lớp:
+- Mã nhóm: 03235
+- Lớp: H209
 
 ## Thành viên và mã vai
 
@@ -24,13 +24,12 @@ Vòng 2 giữ nguyên tác giả và frame, chỉ đổi chỗ K1/K2.
 | L2 | DUONG | SON | MINH | MINH | SON |
 | L3 | SON | MINH | HIEU | HIEU | MINH |
 | L4 | MINH | HIEU | DUONG | DUONG | HIEU |
-| L5 nếu có | | | | | |
 
 | Trách nhiệm | Thành viên |
 | --- | --- |
 | Điều phối, guideline v0/v1 và mã lỗi | Đào Duy Hiếu |
 | Gom audit, snapshot và lịch chuyền | Nguyễn Hồng Sơn |
 | Sprint `checks.py`, đo recall/precision | Phạm Vũ Tùng Dương |
-| Nghiệm thu QC 5, quyết định và trình bày | Phạm hoàng Minh |
+| Nghiệm thu QC 5, quyết định và trình bày | Phạm Hoàng Minh |
 
 Mỗi người ghi một việc đã làm, một chỉ số vòng 1, mục tiêu cụ thể và một thay đổi sẽ thử ở vòng 2. Đưa phần tự đánh giá và số liệu vào báo cáo riêng của nhóm.

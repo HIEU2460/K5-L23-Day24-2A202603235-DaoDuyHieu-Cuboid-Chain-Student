@@ -20,6 +20,10 @@ import math
 import os
 from pathlib import Path
 import re
+import sys
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 FIELDS = "frame,id,class,x,y,z,l,w,h,yaw,occluded".split(",")
 CLASSES = {"Car", "Truck", "Bus", "Cyclist", "Pedestrian"}

@@ -6,6 +6,8 @@ from pathlib import Path
 import re
 import sys
 
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT_FIELDS = set("frame,id,class,x,y,z,l,w,h,yaw,occluded".split(","))

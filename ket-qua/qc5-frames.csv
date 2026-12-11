@@ -1,0 +1,25 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s03f33,F-L1-01,da_kiem_tra,mixed,,,,,r2_L1_K2.csv; 3 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L1,s04f47,F-L1-02,da_kiem_tra,mixed,,,,,r2_L1_K2.csv; 10 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L1,s01f59,F-L1-03,da_kiem_tra,mixed,,E2,,R-03235-04,r2_L1_K2.csv; 18 cuboid <=50m; checks.py flags=1; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L1,s03f40,F-L1-04,da_kiem_tra,mixed,,,,,r2_L1_K2.csv; 5 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L1,s01f08,F-L1-05,da_kiem_tra,mixed,,,,,r2_L1_K2.csv; 11 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L1,s04f43,F-L1-06,da_kiem_tra,mixed,,,,,r2_L1_K2.csv; 8 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L2,s03f02,F-L2-01,da_kiem_tra,mixed,,,,,r2_L2_K2.csv; 15 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L2,s01f24,F-L2-02,da_kiem_tra,mixed,,,,,r2_L2_K2.csv; 25 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L2,s01f01,F-L2-03,da_kiem_tra,mixed,,,,,r2_L2_K2.csv; 25 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L2,s01f37,F-L2-04,da_kiem_tra,mixed,,,,,r2_L2_K2.csv; 17 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L2,s04f07,F-L2-05,da_kiem_tra,mixed,,,,,r2_L2_K2.csv; 19 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L2,s03f12,F-L2-06,da_kiem_tra,mixed,,,,,r2_L2_K2.csv; 15 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L3,s01f56,F-L3-01,da_kiem_tra,mixed,,,,,r2_L3_K2.csv; 12 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L3,s05f01,F-L3-02,da_kiem_tra,mixed,,,,,r2_L3_K2.csv; 9 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L3,s03f53,F-L3-03,da_kiem_tra,mixed,,,,,r2_L3_K2.csv; 11 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L3,s01f15,F-L3-04,da_kiem_tra,mixed,,,,,r2_L3_K2.csv; 7 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L3,s01f34,F-L3-05,da_kiem_tra,mixed,,,,,r2_L3_K2.csv; 8 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L3,s01f28,F-L3-06,da_kiem_tra,mixed,,,,,r2_L3_K2.csv; 8 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L4,s02f01,F-L4-01,da_kiem_tra,mixed,,,,,r2_L4_K2.csv; 7 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L4,s05f47,F-L4-02,da_kiem_tra,mixed,,,,,r2_L4_K2.csv; 5 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L4,s05f41,F-L4-03,da_kiem_tra,mixed,,,,,r2_L4_K2.csv; 10 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L4,s02f13,F-L4-04,da_kiem_tra,mixed,,,,,r2_L4_K2.csv; 15 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L4,s04f27,F-L4-05,da_kiem_tra,mixed,,,,,r2_L4_K2.csv; 15 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
+L4,s04f54,F-L4-06,da_kiem_tra,mixed,,,,,r2_L4_K2.csv; 13 cuboid <=50m; checks.py flags=0; seed=20261210,MINH,MINH,MINH kiểm tra theo vai trò QA lead; đối chiếu snapshot K2 và kết quả checks.py.
